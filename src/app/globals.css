@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-burgundy: #3a322e;
+  --color-burgundy-deep: #2e2724;
+  --color-charcoal: #5e524b;
+  --color-gold: #e3dbd3;
+  --color-crystal-white: #f8f5f2;
+  --color-warm-ivory: #e4ddd6;
+  --color-soft-grey: #c9bfb7;
+}
+
+@layer base {
+  html {
+    background-color: #5e524b;
+    color: #f8f5f2;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #5e524b;
+    color: #f8f5f2;
+    font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(255, 255, 255, 0.35);
+    color: #f8f5f2;
+  }
+}
+
+@layer components {
+  .text-display-hero {
+    font-family: var(--font-cormorant), Georgia, serif;
+    font-weight: 300;
+    font-size: clamp(2.85rem, 6.2vw, 6.25rem);
+    line-height: 0.96;
+    letter-spacing: -0.02em;
+  }
+
+  .text-display-section {
+    font-family: var(--font-cormorant), Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(2.1rem, 4.1vw, 3.8rem);
+    line-height: 1.05;
+    letter-spacing: -0.015em;
+  }
+
+  .text-display-sub {
+    font-family: var(--font-cormorant), Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(1.5rem, 2.5vw, 2.35rem);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+  }
+
+  .text-display-product {
+    font-family: var(--font-cormorant), Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(1.35rem, 1.95vw, 1.85rem);
+    line-height: 1.18;
+    letter-spacing: -0.005em;
+  }
+
+  .text-eyebrow {
+    font-family: var(--font-manrope), system-ui, sans-serif;
+    font-weight: 600;
+    font-size: 0.6875rem;
+    line-height: 1.2;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+  }
+
+  .hairline-gold {
+    border-color: rgba(227, 219, 211, 0.25);
+  }
+
+  .hairline-ivory {
+    border-color: rgba(58, 50, 46, 0.14);
+  }
+
+  .container-editorial {
+    width: 100%;
+    max-width: 1480px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: clamp(1.25rem, 4vw, 4rem);
+    padding-right: clamp(1.25rem, 4vw, 4rem);
+  }
+}
+
+/* Custom thin luxury scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #5e524b;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.35);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

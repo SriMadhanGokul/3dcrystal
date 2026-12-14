@@ -1,0 +1,25 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js build outputs
+/.next/
+/.next-prod/
+/out/
+/build
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment & local tooling
+.env*
+.claude/
+.DS_Store
+Thumbs.db
+
+# Large source / reference media (exported GLB & studio images are tracked in public/)
+*.blend
+*.blend1
+*.mp4
